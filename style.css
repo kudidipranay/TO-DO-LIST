@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  background: blueviolet; /* Gradient background */
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell,
+    "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  background-position: bottom;
+}
+
+.card {
+  width: 80%;
+  max-width: 600px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.05); /* Slightly darker transparent card */
+  border-radius: 15px;
+  backdrop-filter: blur(15px);
+  box-shadow: 5px 5px 25px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  color: #ffcc00; /* Bright yellow for heading */
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+}
+
+#task {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1); /* Light transparent input */
+  border: 0;
+  outline: 0;
+  padding: 15px;
+  border-radius: 15px;
+  color: white;
+}
+
+#task::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.input-container {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+#add-task-btn {
+  background: rgba(255, 255, 255, 0.2); /* Slightly brighter button */
+  border: 0;
+  width: 43px;
+  height: 43px;
+  border-radius: 8px;
+  font-size: 1.6rem;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#add-task-btn:hover {
+  background: rgba(255, 255, 255, 0.35);
+  color: #ffcc00; /* Hover color change */
+}
+
+.todo-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.15); /* Slightly lighter todo background */
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+}
+
+#tasks-container {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.delete-button {
+  color: #00ffff; /* Cyan color */
+  background: transparent;
+  border: 0;
+  font-size: 1rem;
+  font-weight: bold;
+  letter-spacing: 0.2ch;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-button:hover {
+  color: #ff4444; /* Bright red on hover */
+}
